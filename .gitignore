@@ -15,6 +15,7 @@
 /data/**
 outputs/**
 weights/**
+checkpoints/**
 **.DS_Store
 .vscode/**
 wandb/**

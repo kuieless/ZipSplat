@@ -1,0 +1,11 @@
+1、相机坐标对齐，减少漂移
+
+
+2、改图像比例
+
+3、建议同时保存两种 residual：
+
+Raw residual：原图与渲染图直接差异。
+Color-calibrated residual：每帧先做一个全局 RGB affine 对齐，再计算残差。
+
+第二种可以减少整体曝光偏移导致的全图误报。不要替换 raw residual，而是并行保存；局部候选 mask 优先基于 calibrated residual。
